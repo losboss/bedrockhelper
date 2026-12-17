@@ -73,3 +73,5 @@ ehthumbs.db
 *.egg
 *.manifest
 *.spec
+
+.worktrees/
